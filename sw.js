@@ -1,6 +1,6 @@
-const CACHE_NAME = 'hitit-static-v43-record-export';
+const CACHE_NAME = 'hitit-static-v44-ledger-xlsx';
 const baseUrl = new URL('./', self.registration.scope);
-const coreFiles = ['index.html', 'storage.js', 'backup.js', 'cloud-sync.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'].map(file => new URL(file, baseUrl).toString());
+const coreFiles = ['index.html', 'storage.js', 'backup.js', 'ledger-export.js', 'cloud-sync.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'].map(file => new URL(file, baseUrl).toString());
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(coreFiles)));
   self.skipWaiting();
